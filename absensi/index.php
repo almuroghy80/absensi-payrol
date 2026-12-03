@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/config/bootstrap.php'; header('Location: '.url(logged_in()?'admin/dashboard.php':'login.php')); exit;
